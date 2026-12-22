@@ -76,7 +76,7 @@ Production-ready full-stack MERN-style application using **MongoDB, Express, Nod
 ### 1) Clone and open project
 
 ```bash
-git clone https://github.com/Praveencity/Land-Real-Estate-Project.git
+git clone https://github.com/bhandaripraveen/Land-Real-Estate-Project.git
 cd Land-Real-Estate-Project
 ```
 
